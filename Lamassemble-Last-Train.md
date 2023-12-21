@@ -1,0 +1,3 @@
+Lamassemble requires a 'last-train' file needs to be present to run properly. The docker image provides comes with the [latest 'last-train' file](https://gitlab.com/mcfrith/lamassemble/-/blob/master/train/promethion.mat) as of 2023. So, if this version of the 'last-train' file is the one you want to use, you do not need to use the 'Input Last Train Path For Lamassemble' option. 
+
+If you want to use a different 'last-train' file. You must use the 'Input Last Train Path For Lamassemble' option to specify it. Modifying the config.py file will not work. That config.py file was only included to show how the docker image was built, and cannot be used to modify the docker image.
