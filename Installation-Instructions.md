@@ -19,6 +19,7 @@ e.g.
 ```
 conda create -y -n conseqDocker
 conda activate conseqDocker
+conda install python
 ```
 
 
