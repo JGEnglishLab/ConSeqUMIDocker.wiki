@@ -1,4 +1,4 @@
-Welcome to the ConSeqUMIDocker wiki!
+### Welcome to the ConSeqUMIDocker wiki!
 
 The purpose of this program is to allow you to run the default version of [ConSeqUMI](https://github.com/JGEnglishLab/ConSeqUMI) without needing to install all the dependencies. 
 
